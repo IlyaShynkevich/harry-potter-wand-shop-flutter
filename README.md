@@ -1,16 +1,28 @@
-# my_flutter_app
+# Harry Potter Wand Shop (Flutter)
 
-A new Flutter project.
+A Flutter-based mobile application prototype inspired by the Harry Potter universe.  
+The app demonstrates structured UI development, navigation, and clean state handling.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Wand catalog list view
+- Wand detail page
+- Structured navigation between screens
+- Clean and responsive Flutter UI
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter
+- Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Structure
+
+- `lib/` – Application source code
+- `assets/` – Images and static resources
+- `pubspec.yaml` – Dependencies configuration
+
+## How to Run
+
+```bash
+flutter pub get
+flutter run
